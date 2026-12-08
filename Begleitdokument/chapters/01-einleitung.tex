@@ -1,0 +1,74 @@
+\section{Problemstellung und Motivation}
+Buchungssätze in betrieblichen ERP-Systemen bestehen aus einer großen Anzahl kategorialer Buchungsdimensionen, 
+wie Sachkonto, Unterkonto, Kostenstelle, Region oder Geschäftsbereich und können gepaart mit den Regel der 
+doppelten Buchführung als strukturell breite und komplexe Daten beschrieben werden (Gronewald 2026 S.3, S.6ff). 
+Die fachliche Bedeutung einer jeden Buchung leitet sich hierbei weniger aus der Ausprägung jedes einzelnen 
+Merkmals ab, sondern insbesondere aus deren Kombination. Jeder einzelne Wert kann gültig sein, während die 
+gemeinsame Verwendung der benutzten Werte von der üblich genutzten Buchführungsstruktur abweicht. Diese Art 
+Abweichung von bestehenden Mustern, durch die Kombination einzelner, für sich korrekter Werte, wird in der 
+Forschung als lokale beziehungsweise mulitvariate Anomalie bezeichnet (Gronewald 2026 S.5ff, Bukamenko S.4).
+
+Unternehmen stehen vor der Herausforderung fachlich unplausible Buchungen innerhalb immer größer werdenden
+Mengen von Journal Entries zu identifizieren. Manuelle Prüfungen sind aufgrund des umfangreichen Datenvolumens
+kaum zielführend. Regelbasierte Prüfverfahren wie sie im klassischen Journal Entry Testing (JET)
+angewendet werden können daher helfen risikoreiche oder potenziell auffällige Buchungssätze zu entdecken. 
+JETs basieren jedoch auf vorab vorhandenen und in Regeln formalisierten Domänenwissen und sind folglich 
+darauf ausgelegt, lediglich bereits bekannte auffällige Muster zu identifizieren (Gronewald 2026 S.1, S.5ff).
+Zudem enstehen beim JET umfangreiche Ergebnislisten mit einem hohen Anteil an False Positives, die im 
+Anschluss durch eine manuelle Prüfung beurteilt werden müssen. Schreyer 2017 S.1 beschreibt außerdem, 
+dass regelbasierte Prüfverfahren häufig beim Generalisieren des vorhandenen Domänenwissens scheitern 
+und somit neue, unbekannte Anomalien unentdeckt bleiben.
+
+\section{Stand der Forschung}
+Ausgehend von dieser Problemstellung existieren in der Fachliteratur bereits bestehende Forschungsansätze und
+Methoden zur automatisierten und flexiblen Identifikation multivariater Anomalien in Buchungsdaten. Häufig finden
+dabei unüberwachte Machine-Learning-Verfahren, wie Autoencoder, Isolation Forest oder verschiedene Clustering-Arten
+Anwendung (Schreyer 2017 S.13, Gronewald 2024 S.14, Wei 2024 S.13).  
+Ein datengetriebener Machine-Learning-Ansatz mittels unüberwachter Anomalieerkennenung bietet die Möglichkeit
+die Strukturen und Muster innerhalb vorhandener Buchungsdaten zu quantifizieren und zu lernen,
+um daraufhin ungewöhnliche Strukturen erkennen zu können, ohne dass ein vollständig gelabelter Datensatz 
+fehlerhafter Buchungen vorhanden sein muss. Dieses Verfahren bietet gegenüber einem ausschließlich regelbasierten 
+Prüfprozess den Vorteil, dass auch unbekannte multivariate Anomalien erkannt werden können (Wei 2024 S.4, Bukamenko 2022 S.3). 
+Wichtig zu beachten ist jedoch, dass eine statistische Auffälligkeit zunächst nur als Abweichung von 
+gelernten Mustern interpretiert werden darf und nicht automatisch auf eine fachlich fehlerhafte Buchung 
+schließen lässt (Gronewald 2026 S.6ff).
+
+Die Herausforderung besteht folglich nicht nur darin ungewöhnliche Kontierungskombinationen in 
+Journal Lines durch geeignete machine learning Verfahren flexibel zu erkennen, sondern zusätzlich darin
+die gefundenen Anomalien so mit Accounting-Domänenwissen zu verbinden, dass fachlich relevante Fälle für
+eine gezielte Prüfung identifiziert und priorisiert werden können. Gronewald 2026 S.22 beschreibt diese fehlende
+Verbindung als \enquote{Semantic Gap}.
+
+Zur Überbrückung dieser Lücke werden in der Forschung zunehmend hybride Verfahren betrachtet, 
+deren Ziel es ist, die datengetriebene Anomalieerkennung mit dem vorhandenen regelbasierten Domänenwissen
+so zu verbinden. Gronewald 2024 S.15 stellt hierfür zwei unterschiedliche Ansätze vor. 
+Im ersten Ansatz werden Journal Entry Tests und unüberwachte ML-Verfahren unabhängig voneinander angewendet 
+und anschließend die Schnittmenge ihrer Ergebnislisten betrachtet. In den durchgeführten Experimenten gelingt es mit dieser Methode 
+die Anzahl der False Positives deutlich zu reduzieren, wobei weiterhin tatsächliche Anomalien unerkannt bleiben. 
+Im zweiten Ansatz werden die Ergebnisse der Journal Entry Tests als zusätzliche Merkmale in das Training der ML-Modelle
+integriert, wodurch die Erkennungsleistung gegenüber dem Basismodell verbessert werden kann.
+
+Wei 2024 S.14 zeigt außerdem das die durch unüberwachte Verfahren erkannten Anomalien anschließend durch Experten bewertet
+werden können. Die dadurch gewonnenen Erkenntnisse können dazu dienen neue Risikofaktoren 
+für zukünftige Prüfungen abzuleiten.
+
+
+\section{Zielsetzung und Forschungsfrage}
+Das Ziel dieser Arbeit ist die konzeptionelle Entwicklung eines auf Machine-Learning basierenden, hybriden Prüfprozesses
+zur Identifikation unplausibler Kontierungskombinationen in Journal Lines. Hierzu soll zunächst untersucht werden,
+wie die Buchungsdaten aufbereitet werden müssen um durch ein ML-Verfahren analysiert werden zu können.  
+Anschließend soll ein geeignetes ML-Verfahren zur Anomalieerkennung ausgewählt und die Anwendung konzeptionell
+dargestellt werden.  
+
+Darauf aufbauend soll ein Prozess dargestellt werden mit dem die Erkenntnisse aus der Anomalierkennung mit vorhandenem
+Accounting-Domänenwissen verbunden werden können. Das ML- und regelbasierte Verfahren sollen dabei unabhängig 
+voneinander angewendet werden, wodurch ihre Bewertungen zunächst getrennt sichtbar werden, sodass sowohl übereinstimmende als
+auch widersprüchliche Ergebnisse gezielt untersucht werden können. Zusätzliche Kontextinformationen, insbesondere 
+die Materialität einer Buchung, sollen anschließend zur Priorisierung der Prüffälle herangezogen werden.
+
+Daraus ergibt sich die folgende Forschungsfrage:
+
+\textit{Wie kann unüberwachte Anomalieerkennung auf mehrdimensionale Journal-Entry-Daten angewendet und mit explizitem 
+Accounting-Domänenwissen sowie strukturierter Expertenvalidierung zu einem transparenten hybriden Prüfprozess 
+verbunden werden, um fachlich relevante unplausible Kontierungskombinationen zu identifizieren?}
+\newpage
