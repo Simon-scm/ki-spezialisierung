@@ -1,0 +1,282 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{GronewaldFettke2026}{misc}{}{}
+      \name{author}{2}{}{%
+        {{hash=549d180b8c65d8ea48080bd318095946}{%
+           family={Gronewald},
+           familyi={G\bibinitperiod},
+           given={Jan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=f88eb676c206753b0989fa3776b5a10c}{%
+           family={Fettke},
+           familyi={F\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{f78a39ef349f9227dc59c8463824e9a2}
+      \strng{fullhash}{f78a39ef349f9227dc59c8463824e9a2}
+      \strng{fullhashraw}{f78a39ef349f9227dc59c8463824e9a2}
+      \strng{bibnamehash}{f78a39ef349f9227dc59c8463824e9a2}
+      \strng{authorbibnamehash}{f78a39ef349f9227dc59c8463824e9a2}
+      \strng{authornamehash}{f78a39ef349f9227dc59c8463824e9a2}
+      \strng{authorfullhash}{f78a39ef349f9227dc59c8463824e9a2}
+      \strng{authorfullhashraw}{f78a39ef349f9227dc59c8463824e9a2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{SSRN preprint}
+      \field{month}{9}
+      \field{note}{Preprint, not peer-reviewed}
+      \field{title}{Machine-Learning-Based Anomaly Detection in Accounting Data: A Systematic Literature Review}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.2139/ssrn.7464981
+      \endverb
+      \verb{urlraw}
+      \verb https://ssrn.com/abstract=7464981
+      \endverb
+      \verb{url}
+      \verb https://ssrn.com/abstract=7464981
+      \endverb
+    \endentry
+    \entry{bakumenko_detecting_2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=2f9cb31afe13eb732bf9e8f602a558b7}{%
+           family={Bakumenko},
+           familyi={B\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=207f5c2d56cd3e4c5a4a17736b68efe0}{%
+           family={Elragal},
+           familyi={E\bibinitperiod},
+           given={Ahmed},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{d4ca6ee6d1d98f4d9ecd55fa17e714a0}
+      \strng{fullhash}{d4ca6ee6d1d98f4d9ecd55fa17e714a0}
+      \strng{fullhashraw}{d4ca6ee6d1d98f4d9ecd55fa17e714a0}
+      \strng{bibnamehash}{d4ca6ee6d1d98f4d9ecd55fa17e714a0}
+      \strng{authorbibnamehash}{d4ca6ee6d1d98f4d9ecd55fa17e714a0}
+      \strng{authornamehash}{d4ca6ee6d1d98f4d9ecd55fa17e714a0}
+      \strng{authorfullhash}{d4ca6ee6d1d98f4d9ecd55fa17e714a0}
+      \strng{authorfullhashraw}{d4ca6ee6d1d98f4d9ecd55fa17e714a0}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{25}
+      \field{issn}{2079-8954}
+      \field{journaltitle}{Systems}
+      \field{langid}{english}
+      \field{month}{8}
+      \field{number}{5}
+      \field{shortjournal}{Systems}
+      \field{title}{Detecting Anomalies in Financial Data Using Machine Learning Algorithms}
+      \field{volume}{10}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \field{pages}{130}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/systems10050130
+      \endverb
+      \verb{urlraw}
+      \verb https://www.mdpi.com/2079-8954/10/5/130
+      \endverb
+      \verb{url}
+      \verb https://www.mdpi.com/2079-8954/10/5/130
+      \endverb
+    \endentry
+    \entry{schreyer_detection_2018}{misc}{}{}
+      \name{author}{5}{}{%
+        {{hash=ee5314e9dea6ea3c7a1acc8c4959b4e5}{%
+           family={Schreyer},
+           familyi={S\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod}}}%
+        {{hash=0eeef787ff8a03243a1985724113762c}{%
+           family={Sattarov},
+           familyi={S\bibinitperiod},
+           given={Timur},
+           giveni={T\bibinitperiod}}}%
+        {{hash=c3c8c6dd30168f62a0767469c8a9d557}{%
+           family={Borth},
+           familyi={B\bibinitperiod},
+           given={Damian},
+           giveni={D\bibinitperiod}}}%
+        {{hash=39509991baf1f5b54ef9eede853edd37}{%
+           family={Dengel},
+           familyi={D\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3dda5ccf1bd80d4418ca1f97c5aee3a3}{%
+           family={Reimer},
+           familyi={R\bibinitperiod},
+           given={Bernd},
+           giveni={B\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{477fb9f8844bf9b4bf8b2c3e8c5f9b47}
+      \strng{fullhash}{63ff4b8b467d040e53b49123873cca92}
+      \strng{fullhashraw}{63ff4b8b467d040e53b49123873cca92}
+      \strng{bibnamehash}{63ff4b8b467d040e53b49123873cca92}
+      \strng{authorbibnamehash}{63ff4b8b467d040e53b49123873cca92}
+      \strng{authornamehash}{477fb9f8844bf9b4bf8b2c3e8c5f9b47}
+      \strng{authorfullhash}{63ff4b8b467d040e53b49123873cca92}
+      \strng{authorfullhashraw}{63ff4b8b467d040e53b49123873cca92}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{1}
+      \field{eprinttype}{arxiv}
+      \field{langid}{english}
+      \field{month}{8}
+      \field{number}{{arXiv}:1709.05254}
+      \field{title}{Detection of Anomalies in Large Scale Accounting Data using Deep Autoencoder Networks}
+      \field{year}{2018}
+      \field{dateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.1709.05254
+      \endverb
+      \verb{eprint}
+      \verb 1709.05254 [cs.LG]
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/1709.05254
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/1709.05254
+      \endverb
+      \keyw{Computer Science - Computational Engineering,Finance,and Science,Computer Science - Machine Learning}
+    \endentry
+    \entry{GronewaldRombach2024}{misc}{}{}
+      \name{author}{4}{}{%
+        {{hash=549d180b8c65d8ea48080bd318095946}{%
+           family={Gronewald},
+           familyi={G\bibinitperiod},
+           given={Jan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=9a775b97d71632b8997df579589ae667}{%
+           family={Rombach},
+           familyi={R\bibinitperiod},
+           given={Alexander\bibnamedelima Michael},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=9d2a9d8d8e18e5fe8d3f7dca6e7b4856}{%
+           family={Stephan},
+           familyi={S\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod}}}%
+        {{hash=f88eb676c206753b0989fa3776b5a10c}{%
+           family={Fettke},
+           familyi={F\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{bf393a40c325d57482f91491845a85b1}
+      \strng{fullhash}{b3ab225f4dd1ea02ca65fa5389805311}
+      \strng{fullhashraw}{b3ab225f4dd1ea02ca65fa5389805311}
+      \strng{bibnamehash}{b3ab225f4dd1ea02ca65fa5389805311}
+      \strng{authorbibnamehash}{b3ab225f4dd1ea02ca65fa5389805311}
+      \strng{authornamehash}{bf393a40c325d57482f91491845a85b1}
+      \strng{authorfullhash}{b3ab225f4dd1ea02ca65fa5389805311}
+      \strng{authorfullhashraw}{b3ab225f4dd1ea02ca65fa5389805311}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Paper presented at the 1st International Conference on Auditing and Artificial Intelligence}
+      \field{note}{Research-in-progress conference paper}
+      \field{title}{Anomaly Detection in General Ledger Data: Results from a Hybrid Approach}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.dfki.de/fileadmin/user_upload/import/15550_2024_ICAA.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.dfki.de/fileadmin/user_upload/import/15550_2024_ICAA.pdf
+      \endverb
+    \endentry
+    \entry{wei_outlier_2024}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=c7ae73ce835571d9e9a88f83867bb76a}{%
+           family={Wei},
+           familyi={W\bibinitperiod},
+           given={Danyang},
+           giveni={D\bibinitperiod}}}%
+        {{hash=b86c30042ed6177a96094f86b5078610}{%
+           family={Cho},
+           familyi={C\bibinitperiod},
+           given={Soohyun},
+           giveni={S\bibinitperiod}}}%
+        {{hash=b31bb3c0d6eb0b15e0307b311c5039e5}{%
+           family={Vasarhelyi},
+           familyi={V\bibinitperiod},
+           given={Miklos\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=dcde838b277cfb428757a8c93b85bbae}{%
+           family={Te-Wierik},
+           familyi={T\bibinithyphendelim W\bibinitperiod},
+           given={Liam},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{edcdd7ea7dcfa05307a525e0e518f54a}
+      \strng{fullhash}{da237e34e391a4a412da0e988809116e}
+      \strng{fullhashraw}{da237e34e391a4a412da0e988809116e}
+      \strng{bibnamehash}{da237e34e391a4a412da0e988809116e}
+      \strng{authorbibnamehash}{da237e34e391a4a412da0e988809116e}
+      \strng{authornamehash}{edcdd7ea7dcfa05307a525e0e518f54a}
+      \strng{authorfullhash}{da237e34e391a4a412da0e988809116e}
+      \strng{authorfullhashraw}{da237e34e391a4a412da0e988809116e}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{day}{1}
+      \field{issn}{0888-7985, 1558-7959}
+      \field{journaltitle}{Journal of Information Systems}
+      \field{langid}{english}
+      \field{month}{7}
+      \field{number}{2}
+      \field{shorttitle}{Outlier Detection in Auditing}
+      \field{title}{Outlier Detection in Auditing: Integrating Unsupervised Learning within a Multilevel Framework for General Ledger Analysis}
+      \field{volume}{38}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \field{pages}{123\bibrangedash 142}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.2308/ISYS-2022-026
+      \endverb
+      \verb{urlraw}
+      \verb https://publications.aaahq.org/jis/article/38/2/123/12557/Outlier-Detection-in-Auditing-Integrating
+      \endverb
+      \verb{url}
+      \verb https://publications.aaahq.org/jis/article/38/2/123/12557/Outlier-Detection-in-Auditing-Integrating
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

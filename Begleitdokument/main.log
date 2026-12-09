@@ -1,9 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.25)  2 DEC 2026 20:56
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.25)  9 DEC 2026 22:36
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
-**"c:/Users/simon/Documents/FOM Informatik/4. Semester/Spezialisierung KI/Projektarbeit/main.tex"
-(c:/Users/simon/Documents/FOM Informatik/4. Semester/Spezialisierung KI/Projektarbeit/main.tex
+**"c:/Users/simon/Documents/FOM Informatik/4. Semester/Spezialisierung KI/Begleitdokument/main.tex"
+(c:/Users/simon/Documents/FOM Informatik/4. Semester/Spezialisierung KI/Begleitdokument/main.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
 (c:/texlive/2026/texmf-dist/tex/latex/base/article.cls
@@ -844,7 +845,7 @@ Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'ngerman'.
- (build/main.aux
+ (./main.aux
 Package babel Info: 'ngerman' activates 'german' shorthands.
 (babel)             Reported on input line 10.
 )
@@ -912,7 +913,7 @@ Package microtype Info: No adjustment of character kerning.
 File: mt-ptm.cfg 2006/04/20 v1.7 microtype config. file: Times (RS)
 )
 Package hyperref Info: Link coloring OFF on input line 127.
- (build/main.out) (build/main.out)
+ (./main.out) (./main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
@@ -998,7 +999,7 @@ Package biblatex Info: Automatic encoding selection.
 
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'main.bbl' found.
- (build/main.bbl)
+ (./main.bbl)
 Package biblatex Info: Reference section=0 on input line 127.
 Package biblatex Info: Reference segment=0 on input line 127.
  (c:/texlive/2026/texmf-dist/tex/latex/pdflscape/pdflscape.sty
@@ -1011,7 +1012,7 @@ Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 ))
 \c@lstlisting=\count479
-<assets/FOM.jpg, id=20, 361.5909pt x 361.5909pt>
+<assets/FOM.jpg, id=24, 361.5909pt x 361.5909pt>
 File: assets/FOM.jpg Graphic file (type jpg)
 <use assets/FOM.jpg>
 Package pdftex.def Info: assets/FOM.jpg  used on input line 135.
@@ -1093,25 +1094,48 @@ LaTeX Font Info:    Font shape `U/ntxexa/m/n' will be
 {c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc} <./assets/FOM.jpg>]
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/n' will be
 (Font)              scaled to size 17.28pt on input line 174.
- (build/main.toc)
+ (./main.toc)
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
- [2] (./chapters/00-abkuerzungsverzeichnis.tex) (./chapters/01-einleitung.tex
+ [2] (./chapters/00-abkuerzungsverzeichnis.tex) [3
+
+] (./chapters/01-einleitung.tex
+Package acronym Info: Label `acro:ERP' newly defined as it shall be overridden
+although it is yet undefined on input line 2.
+Package acronym Info: Label `acro:JET' newly defined as it shall be overridden
+although it is yet undefined on input line 13.
+Package acronym Info: Label `acro:ML' newly defined as it shall be overridden
+although it is yet undefined on input line 25.
+
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
 l.35 
       [1
 
-
 ] [2]
 LaTeX Font Info:    Font shape `T1/ntxtlf/m/it' will be
 (Font)              scaled to size 12.0pt on input line 73.
  [3])
+LaTeX Font Info:    Font shape `T1/ntxtlf/m/sc' will be
+(Font)              scaled to size 12.0pt on input line 205.
+Package microtype Info: Character `029' is missing
+(microtype)             in font `T1/ntxtlf/m/sc/12'.
+(microtype)             Ignoring protrusion settings for this character.
+LaTeX Font Info:    Trying to load font information for T1+ntxtt on input line 205.
+ (c:/texlive/2026/texmf-dist/tex/latex/newtx/t1ntxtt.fd
+File: t1ntxtt.fd 2012/04/20 v3.1
+)
+LaTeX Font Info:    Font shape `T1/ntxtt/m/n' will be
+(Font)              scaled to size 12.0pt on input line 205.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `ntxtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ [4
 
-LaTeX Warning: Empty bibliography on input line 205.
-
+{c:/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf-pc.enc}]
 
 Package caption Warning: Unused \captionsetup[figure] on input line 74.
 See the caption package documentation for explanation.
@@ -1120,30 +1144,30 @@ See the caption package documentation for explanation.
 Package caption Warning: Unused \captionsetup[table] on input line 75.
 See the caption package documentation for explanation.
 
-(build/main.aux)
+(./main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: CCFF34CFCDBDE228370A1AEF3AC29549;699.
+(rerunfilecheck)             Checksum: 2B0432F8FD5AF565A37DE78CB5861154;843.
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 29436 strings out of 467525
- 492838 string characters out of 5423209
- 1388449 words of memory out of 5000000
- 57899 multiletter control sequences out of 15000+600000
- 658324 words of font info for 105 fonts, out of 8000000 for 9000
+ 29769 strings out of 467525
+ 499811 string characters out of 5423209
+ 1389105 words of memory out of 5000000
+ 58201 multiletter control sequences out of 15000+600000
+ 662331 words of font info for 113 fonts, out of 8000000 for 9000
  1143 hyphenation exceptions out of 8191
- 75i,11n,117p,1088b,2481s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
-Output written on build/main.pdf (5 pages, 439731 bytes).
+ 75i,11n,117p,1090b,2481s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/txfonts/t1xtt.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmb.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmr.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/newtx/ztmri.pfb>
+Output written on main.pdf (7 pages, 458981 bytes).
 PDF statistics:
- 68 PDF objects out of 1000 (max. 8388607)
- 53 compressed objects within 1 object stream
- 9 named destinations out of 1000 (max. 500000)
- 11814 words of extra memory for PDF output out of 12000 (max. 10000000)
+ 151 PDF objects out of 1000 (max. 8388607)
+ 130 compressed objects within 2 object streams
+ 23 named destinations out of 1000 (max. 500000)
+ 14382 words of extra memory for PDF output out of 14400 (max. 10000000)
 
